@@ -1,0 +1,40 @@
+{
+  "name": "tolstoy-russian-md-audited",
+  "release_date": "2026-08-18",
+  "last_audit_date": "2026-08-23",
+  "source_archive": "TEI-master.zip",
+  "source_sha256": "9262b562d88c3ab155bc18d31cd568562ab49bef8fef0cb9507e8c2ca8b30700",
+  "documents": 16573,
+  "category_counts": {
+    "azbuka": 784,
+    "comments": 807,
+    "diaries": 4584,
+    "krug_chtenija": 444,
+    "letters": 9087,
+    "notes": 100,
+    "works": 767
+  },
+  "orthography_mode": "reg",
+  "audit": {
+    "main_body_source_words_checked": 10721002,
+    "main_body_failures": 0,
+    "page_breaks_source": 51162,
+    "page_markers_markdown": 51162,
+    "footnotes": 59205,
+    "footnote_source_words_checked": 945529,
+    "direct_editorial_notes": 17812,
+    "direct_editorial_note_words_checked": 750664,
+    "documented_source_anomalies": 1,
+    "independent_reaudit": {
+      "upstream_tei_commit": "91b92a6b6fe77abbf2302e5654c02dc27ecfdb54",
+      "documents_regenerated": 16573,
+      "exact_regeneration_failures": 0,
+      "independent_source_words_checked": 10703195,
+      "source_order_failures": 0,
+      "source_note_elements_seen": 77018,
+      "source_note_words_seen": 1699999,
+      "manifest_matches_rebuilt": true,
+      "page_markers_match": true
+    }
+  }
+}

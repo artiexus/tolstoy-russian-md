@@ -1,0 +1,9 @@
+﻿# Distribution archives belong in GitHub Releases, not repository history.
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+.DS_Store
+Thumbs.db
+*.tmp
